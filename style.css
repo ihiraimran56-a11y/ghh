@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+
+/* ========== BACK LINK ========== */
+
+.back-link {
+    display: inline-block;
+    margin: 20px 40px;
+    color: #1c69d4;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+/* ========== HEADINGS & TEXT ========== */
+
+h1 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+.desc,
+.price {
+    text-align: center;
+    margin: 10px auto;
+    max-width: 1000px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ========== GENERATIONS CONTAINER ========== */
+
+.generations {
+    width: 100%;
+    padding: 0 40px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* ========== GEN CARD ========== */
+
+.gen-card {
+    background: #222;
+    max-width: 1100px;
+    margin: auto;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* Generation title */
+
+.gen-card h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+
+/* ========== IMAGES AREA ========== */
+
+.gen-images {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* Text labels */
+
+.gen-images p {
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+/* Images — FULL visible, no cut */
+
+.gen-images img {
+    width: 100%;
+    max-height: 350px;
+    height: auto;
+    object-fit: contain;
+    background-color: black;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}

@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+
+/* Back link */
+
+.back-link {
+    display: inline-block;
+    margin: 20px;
+    color: #1c69d4;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    margin: 20px 0 40px;
+}
+
+
+/* Video page layout */
+
+.video-page {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+
+/* Video card */
+
+.video-card {
+    background: #222;
+    width: 350px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+/* Video title */
+
+.video-card h3 {
+    margin-bottom: 10px;
+}
+
+
+/* Local video */
+
+video {
+    width: 100%;
+    border-radius: 10px;
+    background-color: black;
+}
+
+
+/* YouTube iframe */
+
+iframe {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    border: none;
+}
